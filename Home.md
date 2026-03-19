@@ -12,10 +12,10 @@ https://www.fizyr.com/cases
 https://www.fizyr.com/partners
 https://www.fizyr.com/news
 
-Page Title | Page URL | New Meta Description | New Keyword Tag
+| Page Title | Page URL | New Meta Description | New Keyword Tag
 -- | -- | -- | --
-Fizyr: Leading Vision AI for Robotic Automation | fizyr.com | Fizyr provides industry-leading vision AI for robotic picking and placing. Boost throughput to 99%+ with advanced machine learning for logistics and manufacturing. | vision AI, robotic automation, computer vision software, piece picking, logistics automation, Fizyr OS
-Fizyr OS: Product Features & Implementation | fizyr.com/product | Explore Fizyr OS, the most capable vision AI "brain" for robots. Features include 99% accuracy, cascade learning, and a full toolkit for seamless system integration. | Fizyr OS, vision software features, robotic brain, AI implementation, automated picking toolkit, machine learning
+| Fizyr: Leading Vision AI for Robotic Automation | fizyr.com | Fizyr provides industry-leading vision AI for robotic picking and placing. Boost throughput to 99%+ with advanced machine learning for logistics and manufacturing. | vision AI, robotic automation, computer vision software, piece picking, logistics automation, Fizyr OS
+| Fizyr OS: Product Features & Implementation | fizyr.com/product | Explore Fizyr OS, the most capable vision AI "brain" for robots. Features include 99% accuracy, cascade learning, and a full toolkit for seamless system integration. | Fizyr OS, vision software features, robotic brain, AI implementation, automated picking toolkit, machine learning
 Advanced Vision AI Technology & Algorithms | fizyr.com/technology | Discover the tech behind Fizyr: high-res 3D image analysis, advanced occlusion analysis, and cascade learning that generalizes faster with less training data. | 3D image processing, cascade learning, neural networks, occlusion analysis, robotic perception, Physical AI
 About Fizyr: Our Mission & Leadership | fizyr.com/company | Founded as a Delft University spinoff, Fizyr empowers integrators with vision AI to automate dull, dirty, and dangerous tasks in logistics and food processing. | Delft Robotics history, Fizyr team, Ken Fleming CEO, AI software developer, warehouse safety, automation mission
 Robotic Automation Use Cases & Case Studies | fizyr.com/cases | See how Fizyr OS automates depalletizing, singulation, and parcel induction. Real-world solutions for high-variance environments with 2,000+ picks per hour. | depalletizing cases, singulation automation, parcel induction, robotic pick and place, automation ROI, use cases
