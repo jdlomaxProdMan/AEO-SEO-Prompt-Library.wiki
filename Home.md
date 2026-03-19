@@ -8,7 +8,7 @@ Goal: Identify how *COMPANY* is showing up in AEO results, 'position zero' is be
 ### [Define AEO / GEO Improvement Actions](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki/Define-AEO-and-GEO-Upgrades)
 Goal: Create actions to execute to improve AEO / GEO results.
 
-### Create a New, or Improved, FAQ Page
+### [Create a New, or Improved, FAQ Page](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki/Create-(or-Improve)-a-Website-FAQ-Page)
 Goal: Create a new, or more effective, FAQ page that is optimized for 'zero-click' extraction
 
 ### Create a JSON-LD Schema to Improve Machine-Readable FAQ
