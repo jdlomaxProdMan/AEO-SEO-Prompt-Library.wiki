@@ -14,7 +14,7 @@ Goal: Create a new, or more effective, FAQ page that is optimized for 'zero-clic
 ### [Create a JSON-LD Schema to Improve Machine-Readable FAQ](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki/Create-a-JSON%E2%80%90LD-Schema-to-Improve-Your-Websit-Machine%E2%80%90Readable-FAQ)
 Goal: Create a JSON-LD schema to make your page more machine readable for search engines, gen AI systems.  You are making it easier for these systems to understand your company, product or offerings, and getting more control over what the results content shows for AEO / GEO.
 
-### Create an Organization Schema for the Homepage
+### [Create an Organization Schema for the Homepage](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki/Create-an-Organization-Schema-for-Your-Website-Homepage)
 Goal: Create an AEO-optimized organization schema for your site home page. The Organization Schema is a powerful tool for establishing your brand's "Entity" in the eyes of Google. By defining your headquarters, leadership, and social profiles in a structured way, you move from being just a "website" to a verified "Organization" with a high Trust Project score.
  
 ### [Using AI to Create AEO & SEO Optimized Meta Description and Tags](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki/Using-AI-to-Create-AEO-&-SEO-Optimized-Meta-Description-and-Tags)
