@@ -2,7 +2,7 @@
 
 Some prompts I've created and used to make quick work of AEO & SEO to optimize a B2B software website.  Google Gemini is good at these, but any Gen AI tool would work.
 
-### Get a Feel for How the Website is Showing Up in AEO / GEO Results
+### [Get a Feel for How the Website is Showing Up in AEO / GEO Results](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki/Assess-AEO-and-GEO-Results)
 Goal: Identify how *COMPANY* is showing up in AEO results, 'position zero' is becoming the norm for people to get overviews of your content.
 
 ### Define AEO / GEO Improvement Actions
