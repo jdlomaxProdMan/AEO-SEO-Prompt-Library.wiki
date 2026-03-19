@@ -29,12 +29,12 @@ Traditional SEO ensures you maintain high rankings in the standard "blue link" s
 
 ---
 
-### **The "Fizyr Blog Checklist" for Content Creators**
+### **The "Blog Checklist" for Content Creators**
 
 | Component | Requirement | AEO/GEO/SEO Value |
 | :--- | :--- | :--- |
 | **Intro Box** | "Key Takeaways" (3 bullets) | **GEO:** Helps AI summarize the post. |
 | **Headings** | At least two H2s are direct questions | **AEO:** Targets voice search and snippets. |
-| **Formatting** | Use 2+ bulleted lists per post | **GEO:** Makes data easily "scrappable." |
+| **Formatting** | Use 2+ bulleted lists per post | **GEO:** Makes data easily "scrape-able." |
 | **Media** | 1 high-res image + 1 YouTube embed | **SEO:** Increases "Time on Page" and visual rank. |
 | **Conclusion** | Clear CTA + FAQ Section | **AEO/SEO:** Drives conversion and indexing. |
