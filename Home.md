@@ -20,8 +20,7 @@ Goal: Create an AEO-optimized organization schema for your site home page. The O
 ### [Using AI to Create AEO & SEO Optimized Meta Description and Tags](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki/Using-AI-to-Create-AEO-&-SEO-Optimized-Meta-Description-and-Tags)
 Goal: Quickly Create AEO and SEO Optimal Website Page Meta Descriptions and Tags
 
-### [Blog Post Visibility and AI: A Brief Best Practices Guide for AEO, GEO & SEO](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki/Blog-Post-Visibility:-Best-Practices-for-AEO-GEO-&-SEO
-
+### [Blog Post Visibility and AI: A Brief Best Practices Guide for AEO, GEO & SEO](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki/Blog-Post-Visibility:-Best-Practices-for-AEO-GEO-&-SEO)
 
 ## Overview - Some Background on AEO / GEO, Why It's Important
 
