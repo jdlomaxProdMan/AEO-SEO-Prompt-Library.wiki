@@ -1,6 +1,6 @@
-To ensure all future Fizyr blog posts are optimized for the 2026 digital landscape, you should follow a **"Machine-First, Human-Centric"** framework. This approach satisfies traditional search engines (SEO), direct-answer bots (AEO), and generative AI models (GEO).
+To ensure all future blog posts are optimized for the 2026 digital landscape, you should follow a **"Machine-First, Human-Centric"** framework. This approach satisfies traditional search engines (SEO), direct-answer bots (AEO), and generative AI models (GEO).
 
-Here is the master guideline for all Fizyr blog content:
+Here is the master guideline for all blog content.  It's a lot, more than just writing good, keyword rich content.  But in order to have visibility in the new world of AI generated results, the 'zero-clicks' world, you have to create more machine readable content.
 
 ---
 
@@ -14,18 +14,18 @@ Answer Engine Optimization is about being the "Featured Snippet" or the voice-se
 ### **2. GEO Strategy: "Fact-Density & Citations"**
 Generative Engine Optimization ensures that when an AI (like ChatGPT or Perplexity) synthesizes a report on robotics, it cites Fizyr.
 
-* **Bold Technical Entities:** Bold key industry terms and proprietary technologies (e.g., **Fizyr OS**, **Cascade Learning**, **Vision AI**) to signal their importance to AI scrapers.
+* **Bold Technical Entities:** Bold key industry terms and proprietary technologies to signal their importance to AI scrapers.
 * **The "TL;DR" Executive Summary:** Place a 3-bullet "Key Takeaways" box at the very top of the post. AI models prioritize the beginning of a document for summarization.
-* **External Authority Linking:** Link to at least two high-authority external sources (e.g., IFR.org, IEEE, or partner sites like Yaskawa). This builds a "Knowledge Graph" connection between Fizyr and industry leaders.
+* **External Authority Linking:** Link to at least two high-authority external sources (e.g. partners, online publications, customers). This builds a "Knowledge Graph" connection between Fizyr and industry leaders.
 * **Data Points:** Include at least one specific statistic or metric per post (e.g., *"99.9% accuracy"* or *"$20B market growth"*). AI models prefer "hard data" over qualitative descriptions.
 
 ### **3. SEO Strategy: "Authority & Intent"**
 Traditional SEO ensures you maintain high rankings in the standard "blue link" search results.
 
 * **Semantic Keywords:** Use a primary keyword in the first 100 words and include "LSI" (Latent Semantic Indexing) keywords—terms naturally related to the topic—throughout.
-* **Strategic Internal Linking:** Every post must link to at least one **Product** page and one **Case Study**. This passes "link juice" to your conversion-focused pages.
-* **Descriptive Alt-Text:** Every image must have alt-text that describes the image *and* includes a keyword (e.g., *"Robotic arm using Fizyr OS for parcel induction"*).
-* **URL Slugs:** Keep URLs short and descriptive (e.g., `fizyr.com/news/robotic-os-trends` instead of a long, date-based string).
+* **Strategic Internal Linking:** Every post must link to at least one **Product** page and one **Case Study**, or another high-content, relevant page. This passes "link juice" to your conversion-focused pages.
+* **Descriptive Alt-Text:** Every image must have alt-text that describes the image *and* includes a keyword.
+* **URL Slugs:** Keep URLs short and descriptive (e.g., `company.com/news/robotic-os-trends` instead of a long, date-based string).
 
 ---
 
@@ -38,14 +38,3 @@ Traditional SEO ensures you maintain high rankings in the standard "blue link" s
 | **Formatting** | Use 2+ bulleted lists per post | **GEO:** Makes data easily "scrappable." |
 | **Media** | 1 high-res image + 1 YouTube embed | **SEO:** Increases "Time on Page" and visual rank. |
 | **Conclusion** | Clear CTA + FAQ Section | **AEO/SEO:** Drives conversion and indexing. |
-
----
-
-### **Example of the "Snippet" Method:**
-
-> **H2: What is the benefit of a hardware-agnostic Vision OS?**
-> **Answer:** A hardware-agnostic Vision OS, such as **Fizyr OS**, allows system integrators to pair advanced **Vision AI** with any robotic arm or 3D camera. This flexibility prevents vendor lock-in, reduces integration costs, and ensures that automated cells can be upgraded with the latest sensor technology without rewriting core software logic.
-
-
-
-**Would you like me to draft a "Template" document based on these guidelines that your marketing team can use for every new post?**
