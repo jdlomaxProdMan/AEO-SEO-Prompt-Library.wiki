@@ -11,7 +11,7 @@ Goal: Create actions to execute to improve AEO / GEO results.
 ### [Create a New, or Improved, FAQ Page](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki/Create-(or-Improve)-a-Website-FAQ-Page)
 Goal: Create a new, or more effective, FAQ page that is optimized for 'zero-click' extraction
 
-### Create a JSON-LD Schema to Improve Machine-Readable FAQ
+### [Create a JSON-LD Schema to Improve Machine-Readable FAQ](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki/Create-a-JSON%E2%80%90LD-Schema-to-Improve-Your-Websit-Machine%E2%80%90Readable-FAQ)
 Goal: Create a JSON-LD schema to make your page more machine readable for search engines, gen AI systems.  You are making it easier for these systems to understand your company, product or offerings, and getting more control over what the results content shows for AEO / GEO.
 
 ### Create an Organization Schema for the Homepage
