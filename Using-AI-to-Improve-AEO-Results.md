@@ -4,7 +4,7 @@ Using AI to Create AEO & SEO Optimized Meta Description and Tags
 AEO is taking over from SEO. It's important to understand how the gen AI models perceives your business and products, and interprets that information for users.  And it's even more important to understand basic actions to take to improve that presence.
 
 ## Goal
-Identify how Fizyr is showing up in AEO results, 'position zero' is becoming the norm for people to get overviews of your content. 
+Identify how *COMPANY* is showing up in AEO results, 'position zero' is becoming the norm for people to get overviews of your content. 
 ## Prompt
 > Here are five questions about Fizyr. Can you provide me with the aeo content result from google.com for those questions? 1. What is Fizyr and what do they do?; 2. How does Fizyr vision AI work?; 3. Who are Fizyr's most important partners and integrators?; 4. What are the main use cases for Fizyr OS?; 5. What differentiates Fizyr from their competitors?
 
