@@ -12,11 +12,11 @@ Answer Engine Optimization is about being the "Featured Snippet" or the voice-se
 * **Structured Data (FAQ Schema):** Every blog post should conclude with 3–5 FAQs at the bottom, wrapped in **JSON-LD FAQ Schema**. This effectively "feeds" the answer to Google’s crawler.
 
 ### **2. GEO Strategy: "Fact-Density & Citations"**
-Generative Engine Optimization ensures that when an AI (like ChatGPT or Perplexity) synthesizes a report on robotics, it cites Fizyr.
+Generative Engine Optimization ensures that when an AI (like ChatGPT or Perplexity) synthesizes a report on robotics, it cites your company.
 
 * **Bold Technical Entities:** Bold key industry terms and proprietary technologies to signal their importance to AI scrapers.
 * **The "TL;DR" Executive Summary:** Place a 3-bullet "Key Takeaways" box at the very top of the post. AI models prioritize the beginning of a document for summarization.
-* **External Authority Linking:** Link to at least two high-authority external sources (e.g. partners, online publications, customers). This builds a "Knowledge Graph" connection between Fizyr and industry leaders.
+* **External Authority Linking:** Link to at least two high-authority external sources (e.g. partners, online publications, customers). This builds a "Knowledge Graph" connection between your company and industry leaders.
 * **Data Points:** Include at least one specific statistic or metric per post (e.g., *"99.9% accuracy"* or *"$20B market growth"*). AI models prefer "hard data" over qualitative descriptions.
 
 ### **3. SEO Strategy: "Authority & Intent"**
