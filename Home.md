@@ -21,6 +21,7 @@ Goal: Create an AEO-optimized organization schema for your site home page. The O
 Goal: Quickly Create AEO and SEO Optimal Website Page Meta Descriptions and Tags
 
 ### [Blog Post Visibility and AI: A Brief Best Practices Guide for AEO, GEO & SEO](https://github.com/jdlomaxProdMan/AEO-SEO-Prompt-Library/wiki/Blog-Post-Visibility:-Best-Practices-for-AEO-GEO-&-SEO)
+Goal: Outline a process that improves your blog post visibility in AEO & GEO, without leaving SEO behind
 
 ## Overview - Some Background on AEO / GEO, Why It's Important
 
